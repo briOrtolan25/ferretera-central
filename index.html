@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretera Central - Tickets</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilo_index.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+
+    <section class="section has-text-centered">
+        <img src="img/logo_blanco.png" alt="Logo Ferretera Central" class="logo mb-3 girar-logo">
+        <h1 class="title has-text-white">Ferretera Central</h1>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-ninety">
+                    <div class="panel-tickets box has-text-centered">
+                        <iframe 
+                            title="Sistema tickets"
+                            src="https://app.powerbi.com/reportEmbed?reportId=6a9f1e9f-1f9a-427d-8367-434c01542fbe&autoAuth=true&ctid=d9e93928-a015-41c7-9572-6317b44f44d1" 
+                            frameborder="0" 
+                            allowfullscreen="true">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botón volver arriba -->
+    <button id="scrollTopBtn" title="Volver arriba">&#8679;</button>
+
+    <!-- Script para el botón -->
+    <script>
+        const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+        // Mostrar el botón solo cuando el scroll es mayor a 300px
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.style.display = "block";
+            } else {
+                scrollTopBtn.style.display = "none";
+            }
+        };
+
+        // Al hacer clic, subir suavemente
+        scrollTopBtn.onclick = function() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        };
+    </script>
+</body>
+</html>
